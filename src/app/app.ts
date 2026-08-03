@@ -1,14 +1,9 @@
-import { Component, signal } from '@angular/core';
-import { Menu } from './components/menu/menu';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
-  imports: [
-    Menu
-  ],
+  imports: [],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
-export class App {
-  protected readonly title = signal('WebCV');
-}
+export class App {}
